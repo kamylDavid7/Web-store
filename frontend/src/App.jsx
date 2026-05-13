@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react"
 import axios from "axios"
 
-const API_URL = "http://localhost:5001"
+const API_URL = "https://web-store-qjw3.onrender.com"
 const WHATSAPP_NUMBER = "573022241453"
 
 async function uploadImageToCloudinary(file) {
